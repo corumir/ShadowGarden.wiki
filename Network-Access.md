@@ -1,0 +1,7 @@
+The term “network access” is very loosely defined.  Cyber actors use it to describe many different vectors, permission levels, and entry points.  The common offer using this term refers to RDP- and VPN-based access.  Usually in the form of credentials to one or more computers.
+
+Such remote access can be and often is supplied through the ConnectWise and TeamViewer software, which provide criminals with RDP-like capabilities.  Remote monitoring and management (RMM) software like this is designed to help IT professionals manage networks – and as such, offer access and elevated permissions into multiple machines. As one can imagine, that kind of access may be very attractive to cybers actors.
+
+VPN access can be gained and sold through various software, such as Citrix, Fortinet, and Pulse Secure products – just to name a few that have been in the news recently.
+
+To justify pricing, network access is described.  Access to the Windows network.  Access to DC + All Servers.  Selling Network Admin access.  These and similar phrases are keyword sellers use to provide buyers the right amount of information to make a judgement to buy -- without giving away what is being sold to researchers, who are likely to burn the offer.
