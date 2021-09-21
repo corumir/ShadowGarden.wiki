@@ -1,0 +1,3 @@
+**Cloud Storage Solutions MITRE** [T1078 – Valid Accounts: Cloud Accounts](https://attack.mitre.org/techniques/T1078/004/). 
+
+Another type of software that can be compromised using stolen credentials. Such solutions include Amazon Web services, Microsoft Azure, and more. While may not easily provide actual network access, web-based compromises are popular among other threat actors – like those seeking to spread malware via exploit kits or to sniff credit card data.
