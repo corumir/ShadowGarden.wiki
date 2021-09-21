@@ -1,0 +1,3 @@
+**Vulnerabilities MITRE**  [T1190 – Exploit Public-Facing Application](https://attack.mitre.org/techniques/T1190/). 
+
+A cyber actor can use a public or custom script to discover software containing vulnerabilities and then exploit this flaw to access an organization using the vulnerable software. This type of initial access is usually limited to the ability to run code using a specific vulnerability, which allows actors to pivot further within the targeted environment.
